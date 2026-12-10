@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./.github/formacao-php-banner-dark.png">
-    <img src="./.github/formacao-php-banner.png" alt="Formação PHP: dos fundamentos ao avançado, estudos e exercícios práticos sem uso de IA">
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/formacao-php-banner-mit-dark.png">
+    <img src="./.github/formacao-php-banner-mit.png" alt="Formação PHP: dos fundamentos ao avançado, estudos e exercícios práticos sem uso de IA, licença MIT">
   </picture>
 </p>
 
