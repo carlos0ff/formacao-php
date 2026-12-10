@@ -25,3 +25,16 @@ Repositório dedicado aos estudos de PHP, desde os fundamentos da linguagem até
 ## Licença
 
 Distribuído sob a licença [MIT](./LICENSE).
+
+## Estrutura
+
+| Pasta | Conteúdo |
+|---|---|
+| `fullstackphp/` | Arquivos de apoio usados por todas as aulas |
+| `02-iniciando-do-zero-com-php/` | Fundamentos: saída, variáveis, operadores, arrays, controle, funções |
+| `03-manipulacao-e-tratamento/` | Strings, arrays, datas, arquivos, formulários, upload, cookies e sessões |
+| `04-php-orientado-a-objetos/` | Classes, encapsulamento, herança, interfaces, traits |
+| `05-banco-de-dados-com-pdo/` | PDO, transações, statements e modelo de dados |
+| `06-seguranca-e-boas-praticas/` | Configurações, sessões, senhas, XSS e CSRF |
+| `07-recursos-e-componentes/` | Composer, componentes, views, paginação, rotas |
+| `08-projeto-website-com-mvc/` | Projeto final: website com arquitetura MVC |
