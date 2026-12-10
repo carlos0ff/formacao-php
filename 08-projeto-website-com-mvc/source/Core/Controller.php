@@ -5,9 +5,8 @@ namespace Source\Core;
 use Source\Support\Seo;
 
 /**
- * FSPHP | Class Controller
+ * Class Controller
  *
- * @author Robson V. Leite <cursos@upinside.com.br>
  * @package Source\Core
  */
 class Controller

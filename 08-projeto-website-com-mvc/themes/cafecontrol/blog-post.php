@@ -8,7 +8,7 @@
                 <div class="post_page_meta">
                     <div class="author">
                         <div><img src="<?= theme("/assets/images/avatar.jpg"); ?>"/></div>
-                        <div class="name">Por: Robson V. Leite</div>
+                        <div class="name">Por: Equipe CaféControl</div>
                     </div>
                     <div class="date">Dia 11/10/2018 - 14h22</div>
                 </div>

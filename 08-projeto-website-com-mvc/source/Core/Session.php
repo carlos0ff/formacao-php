@@ -5,9 +5,8 @@ namespace Source\Core;
 use Source\Support\Message;
 
 /**
- * FSPHP | Class Session
+ * Class Session
  *
- * @author Robson V. Leite <cursos@upinside.com.br>
  * @package Source\Core
  */
 class Session

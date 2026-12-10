@@ -1,8 +1,6 @@
 # ************************************************************
-# Full Stack PHP Developer
-# By Robson V. Leite <cursos@upinside.com.br>
+# Formação PHP
 #
-# https://www.upinside.com.br
 # ************************************************************
 
 

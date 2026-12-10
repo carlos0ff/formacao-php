@@ -1,12 +1,11 @@
 {
-  "name": "upinside/fsphp",
-  "description": "Formação Full Stack PHP Developer",
+  "name": "carlos0ff/cafecontrol",
+  "description": "Formação PHP | Projeto website com MVC (CaféControl)",
   "minimum-stability": "stable",
   "authors": [
     {
-      "name": "Robson V. Leite",
-      "email": "cursos@upinside.com.br",
-      "homepage": "https://www.upinside.com.br",
+      "name": "José Carlos",
+      "homepage": "https://github.com/carlos0ff",
       "role": "Developer"
     }
   ],

@@ -4,7 +4,6 @@ namespace Source\Core;
 
 /**
  * Class Message
- * @author Robson V. Leite <cursos@upinside.com.br>
  * @package Source\Core
  */
 class Message

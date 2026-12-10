@@ -6,7 +6,7 @@
             <div class="post_page_meta">
                 <div class="author">
                     <div><img src="assets/images/avatar.jpg"/></div>
-                    <div class="name">Por: Robson V. Leite</div>
+                    <div class="name">Por: Equipe CaféControl</div>
                 </div>
                 <div class="date">Dia 11/10/2018 - 14h22</div>
             </div>
@@ -73,10 +73,10 @@
             <h3 class="social_share_title icon-heartbeat">Ajude seus amigos a controlar:</h3>
             <div class="social_share_medias">
                 <!--facebook-->
-                <div class="fb-share-button" data-href="https://www.fsphp.com/post/"
+                <div class="fb-share-button" data-href="https://www.cafecontrol.com.br/post/"
                      data-layout="button_count" data-size="large" data-mobile-iframe="true">
                     <a target="_blank"
-                       href="https://www.facebook.com/sharer/sharer.php?u=https://www.fsphp.com/post"
+                       href="https://www.facebook.com/sharer/sharer.php?u=https://www.cafecontrol.com.br/post"
                        class="fb-xfbml-parse-ignore">Compartilhar</a>
                 </div>
                 <div id="fb-root"></div>
@@ -91,7 +91,7 @@
 
                 <!--twitter-->
                 <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-size="large"
-                   data-text="Text" data-url="https://www.fsphp.com/post" data-via="username" data-hashtags="hashtag"
+                   data-text="Text" data-url="https://www.cafecontrol.com.br/post" data-via="username" data-hashtags="hashtag"
                    data-related="account" data-show-count="false">Tweet</a>
                 <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
             </div>

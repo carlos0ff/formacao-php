@@ -4,7 +4,6 @@ namespace Source\Core;
 
 /**
  * Class Model Layer Supertype Pattern
- * @author Robson V. Leite <cursos@upinside.com.br>
  * @package Source\Models
  */
 abstract class Model

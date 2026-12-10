@@ -6,28 +6,28 @@
 
     <div class="terms_page_content">
         <div class="htmlchars">
-            <p>Estes termos de serviço regulam o uso deste site e outros sites da UpInside Treinamentos. Ao acessá-lo
+            <p>Estes termos de serviço regulam o uso deste site e outros sites da CaféControl. Ao acessá-lo
                 você
                 concorda com estes termos.</p>
             <p><strong>Acesso ao site</strong></p>
-            <p>Para acessar o conteúdo do(s) site(s) da UpInside Treinamentos, pode ser solicitado ao usuário algumas
+            <p>Para acessar o conteúdo do(s) site(s) da CaféControl, pode ser solicitado ao usuário algumas
                 informações pessoais como nome, e-mail e outros. Se acharmos que as informações não são corretas ou
                 verdadeiras, temos o direito de recusar e/ou cancelar o acesso a qualquer tempo, sem notificação
                 prévia.</p>
             <p><strong>Restrições ao uso</strong></p>
-            <p>Você só poderá usar este e outros sites da UpInside Treinamentos para propósitos permitidos por nós. Você
+            <p>Você só poderá usar este e outros sites da CaféControl para propósitos permitidos por nós. Você
                 não
                 poderá usá-lo em qualquer outro objetivo, especialmente comercial, sem o nosso consentimento prévio. Não
                 associe nossas marcas a nenhuma outra. Não exponha nosso nome, logotipo, logomarca entre outros,
                 indevidamente e de forma a causar confusão.</p>
             <p><strong>Propriedade da informação</strong></p>
-            <p>O conteúdo do site, assim como qualquer conteúdo da UpInside Treinamentos não pode ser copiado,
+            <p>O conteúdo do site, assim como qualquer conteúdo da CaféControl não pode ser copiado,
                 distribuído,
                 publicado, carregado, postado ou transmitido por qualquer outro meio sem o nosso consentimento prévio, a
                 não
                 ser que a finalidade seja apenas a divulgação.</p>
             <p><strong>Comentários</strong></p>
-            <p>Ao postar algum comentário ou depoimento em nosso site você autoriza a UpInside Treinamentos a publicação
+            <p>Ao postar algum comentário ou depoimento em nosso site você autoriza a CaféControl a publicação
                 do
                 mesmo em qualquer lugar que desejarmos, a fim de cooperar com a divulgação de nossos produtos.</p>
             <p><strong>Aviso legal</strong></p>
@@ -37,14 +37,14 @@
                 oferecido como está e sem garantias de qualquer tipo, expressas ou implícitas. O conteúdo deste site não
                 é
                 palavra final sobre qualquer assunto, e podemos fazer melhorias a qualquer momento.</p>
-            <p>Você, e não a UpInside Treinamentos, assume o custo de qualquer serviço, reparo ou correção necessários
+            <p>Você, e não a CaféControl, assume o custo de qualquer serviço, reparo ou correção necessários
                 no
                 caso de qualquer perda ou dano consequente do uso deste site ou seu conteúdo.</p>
             <p>Você entende que nossa empresa não pode e não garante que arquivos disponíveis para download da Internet
                 estejam livres de vírus, worms, cavalos de Tróia ou outro código que possa manifestar propriedades
                 contaminadoras ou destrutivas.</p>
             <p><strong>Limitação de responsabilidade</strong></p>
-            <p>A empresa (UpInside Treinamentos), suas filiais, afiliados, licenciantes, provedores de serviço,
+            <p>A empresa (CaféControl), suas filiais, afiliados, licenciantes, provedores de serviço,
                 provedores
                 de conteúdo, empregados, agentes, administradores e diretores não serão responsáveis por qualquer dano
                 eventual, direto, indireto, punitivo, real, consequente, especial, exemplar ou de qualquer outro tipo,
@@ -71,7 +71,7 @@
                 as Partes Isentas de qualquer reivindicação de terceiros resultante do uso da informação contida neste
                 site.</p>
             <p><strong>Marcas registradas</strong></p>
-            <p>Marcas e logos presentes neste site são propriedade da UpInside Treinamentos ou da parte que as
+            <p>Marcas e logos presentes neste site são propriedade da CaféControl ou da parte que as
                 disponibilizaram para a empresa. A empresa e as partes que disponibilizaram marca e logo detém todos os
                 direitos sobre as mesmas.</p>
             <p><strong>Informação provida pelo usuário</strong></p>

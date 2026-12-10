@@ -7,7 +7,6 @@ use \PDOException;
 
 /**
  * Class Connect Singleton Pattern
- * @author Robson V. Leite <cursos@upinside.com.br>
  * @package Source\Core
  */
 class Connect
