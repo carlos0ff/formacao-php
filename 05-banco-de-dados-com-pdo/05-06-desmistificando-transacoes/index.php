@@ -1,6 +1,6 @@
 <?php
-require __DIR__ . '/../../fullstackphp/fsphp.php';
-fullStackPHPClassName("05.06 - Desmistificando transações");
+require __DIR__ . '/../../suporte/bootstrap.php';
+tituloAula("05.06 - Desmistificando transações");
 
 require __DIR__ . "/../source/autoload.php";
 
@@ -21,4 +21,4 @@ use Source\Database\Connect;
  * [ Durabilidade ] Resumo: Os efeitos de uma transação em caso de sucesso (commit) devem
  * persistir no banco de dados (Uma transação só tem sentido se houver gravação)
  */
-fullStackPHPClassSession("transaction", __LINE__);
+secaoAula("transaction", __LINE__);

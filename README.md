@@ -30,7 +30,7 @@ Distribuído sob a licença [MIT](./LICENSE).
 
 | Pasta | Conteúdo |
 |---|---|
-| `fullstackphp/` | Arquivos de apoio usados por todas as aulas |
+| `suporte/` | Arquivos de apoio usados por todas as aulas (`bootstrap.php`, `estilo.css`, `modelo-aula.php`) |
 | `02-iniciando-do-zero-com-php/` | Fundamentos: saída, variáveis, operadores, arrays, controle, funções |
 | `03-manipulacao-e-tratamento/` | Strings, arrays, datas, arquivos, formulários, upload, cookies e sessões |
 | `04-php-orientado-a-objetos/` | Classes, encapsulamento, herança, interfaces, traits |

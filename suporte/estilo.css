@@ -1,11 +1,11 @@
 /**
-Full Stack PHP Developer Console CSS
+ * Formação PHP | Estilo do console das aulas
  */
 @import url('https://fonts.googleapis.com/css?family=Open+sans|Source+Code+Pro');
 
 :root {
-    --fsphp: #1F2026;
-    --fsline: #475163;
+    --escuro: #1F2026;
+    --linha: #475163;
     --green: #35ba9b;
     --blue: #3aadd9;
     --yellow: #f5b945;
@@ -32,7 +32,7 @@ a {
 h1, h2, h3, h4, h5, h6, p, article, pre {
     margin: 20px 0;
     padding-left: 10px;
-    border-left: 5px solid var(--fsline);
+    border-left: 5px solid var(--linha);
 }
 
 p {
@@ -40,20 +40,13 @@ p {
     margin: 10px 0;
 }
 
-.logofsphp {
-    margin-bottom: 30px;
-    display: block;
-    margin: 0 auto 30px auto;
-    width: 160px;
-    max-width: 50%;
-}
 
 .tag {
     font-family: "Source Code Pro", serif;
     font-size: 0.75rem;
     color: #FFFFFF;
     display: inline-block;
-    background: var(--fsline);
+    background: var(--linha);
     padding: 3px 10px 4px 10px;
     -webkit-border-radius: 4px;
     -moz-border-radius: 4px;
@@ -98,7 +91,7 @@ p {
 .code {
     font-family: "Source Code Pro", serif;
     font-size: 0.8rem;
-    background: var(--fsline);
+    background: var(--linha);
     color: #FFFFFF;
     padding: 20px;
     -webkit-border-radius: 4px;
@@ -115,7 +108,7 @@ p {
     display: block;
     padding: 10px;
     margin: 30px 0;
-    background-color: var(--fsphp);
+    background-color: var(--escuro);
 }
 
 .line-session {
@@ -132,7 +125,7 @@ form {
     -webkit-border-radius: 4px;
     -moz-border-radius: 4px;
     border-radius: 4px;
-    border-left: 5px solid var(--fsline);
+    border-left: 5px solid var(--linha);
 }
 
 form input {
@@ -141,7 +134,7 @@ form input {
     padding: 10px;
     font-size: 1em;
     font-family: "Open Sans", serif;
-    border: 1px solid var(--fsline);
+    border: 1px solid var(--linha);
     -webkit-border-radius: 4px;
     -moz-border-radius: 4px;
     border-radius: 4px;

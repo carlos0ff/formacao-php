@@ -1,6 +1,6 @@
 <?php
-require __DIR__ . '/../../fullstackphp/fsphp.php';
-fullStackPHPClassName("04.06 - Interpretação e operações pt2");
+require __DIR__ . '/../../suporte/bootstrap.php';
+tituloAula("04.06 - Interpretação e operações pt2");
 
 require __DIR__ . "/source/autoload.php";
 
@@ -10,7 +10,7 @@ require __DIR__ . "/source/autoload.php";
  *
  * inacessível = propridade é privada ou não existe
  */
-fullStackPHPClassSession("__set", __LINE__);
+secaoAula("__set", __LINE__);
 
 
 /*
@@ -18,14 +18,14 @@ fullStackPHPClassSession("__set", __LINE__);
  * http://php.net/manual/pt_BR/language.oop5.overloading.php#object.get
  *
  */
-fullStackPHPClassSession("__get", __LINE__);
+secaoAula("__get", __LINE__);
 
 
 /*
  * [ isset ] Executada automaticamente quando um teste ISSET ou EMPTY é executado em uma propriedade inacessível
  * http://php.net/manual/pt_BR/language.oop5.overloading.php#object.isset
  */
-fullStackPHPClassSession("__isset", __LINE__);
+secaoAula("__isset", __LINE__);
 
 
 /*
@@ -33,18 +33,18 @@ fullStackPHPClassSession("__isset", __LINE__);
  * http://php.net/manual/pt_BR/language.oop5.overloading.php#object.call
  *
  */
-fullStackPHPClassSession("__call", __LINE__);
+secaoAula("__call", __LINE__);
 
 
 /*
  * [ unset ] Executada automaticamente quando se tenta usar unset em uma propriedade inacessível
  * http://php.net/manual/pt_BR/language.oop5.overloading.php#object.unset
  */
-fullStackPHPClassSession("__toString", __LINE__);
+secaoAula("__toString", __LINE__);
 
 
 /*
  * [ unset ] Executada automaticamente quando se tenta usar unset em uma propriedade inacessível
  * http://php.net/manual/pt_BR/language.oop5.overloading.php#object.unset
  */
-fullStackPHPClassSession("__unset", __LINE__);
+secaoAula("__unset", __LINE__);

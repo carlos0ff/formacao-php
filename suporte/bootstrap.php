@@ -1,7 +1,6 @@
 <?php
 /**
- * Formação Full Stack PHP Developer UpInside
- * @author Robson V. Leite <https://www.upinside.com.br>
+ * Formação PHP | Arquivo de apoio carregado por todas as aulas
  *
  * Document content and charset
  */
@@ -14,7 +13,7 @@ header("Content-Type: text/html; charset=utf-8");
  * Define a função para output de erros.
  */
 date_default_timezone_set("America/Sao_Paulo");
-set_error_handler("fullStackPHPErrorHandler");
+set_error_handler("exibirErro");
 
 /**
  * [ php config ] Altera modo de erro e exibição do var_dump.
@@ -27,19 +26,18 @@ ini_set("error_reporting", E_ALL);
 ini_set('xdebug.overload_var_dump', 1);
 
 /**
- * [ interface ] Style, icon and logo
+ * [ interface ] Estilo e ícone
  */
-echo "<link rel='stylesheet' href='../../fullstackphp/fsphp.css'/>",
-"<link rel='icon' href='https://www.upinside.com.br/uploads/fsphpicon.png'/>",
-"<img class='logofsphp' src='https://www.upinside.com.br/uploads/fsphp.png'/>";
+echo "<link rel='stylesheet' href='../../suporte/estilo.css'/>",
+"<link rel='icon' href='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐘</text></svg>'/>";
 
 
 /**
  * [ Title Function ] Cria o título do arquivo para o browser
  */
-function fullStackPHPClassName($className)
+function tituloAula($className)
 {
-    echo "<title>{$className} | Full Stack PHP Developer</title>";
+    echo "<title>{$className} | Formação PHP</title>";
 }
 
 
@@ -48,7 +46,7 @@ function fullStackPHPClassName($className)
  * @var $color = red | green | yellow | blue
  * @var line = __LINE__
  */
-function fullStackPHPClassSession($session, $line, $color = null)
+function secaoAula($session, $line, $color = null)
 {
     $line = (!empty($line) ? " <span class='line-session'>| Linha {$line}</span>" : "");
     $session = (!empty($session) ? "[ {$session}{$line} ]" : "");
@@ -60,7 +58,7 @@ function fullStackPHPClassSession($session, $line, $color = null)
 /**
  * [ Default errors ] Função para exibir erros do PHP
  */
-function fullStackPHPErrorHandler($error, $message, $file, $line)
+function exibirErro($error, $message, $file, $line)
 {
     $color = ($error == E_USER_ERROR ? "red" : "yellow");
     echo "<div class='trigger' style='border-color: var(--{$color}); color:var(--{$color});'>[ Linha {$line} ] {$message}<small>{$file}</small></div>";

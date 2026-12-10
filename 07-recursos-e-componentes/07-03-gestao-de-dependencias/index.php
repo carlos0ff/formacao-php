@@ -1,9 +1,9 @@
 <?php
-require __DIR__ . '/../../fullstackphp/fsphp.php';
-fullStackPHPClassName("07.03 - Gestão de dependências");
+require __DIR__ . '/../../suporte/bootstrap.php';
+tituloAula("07.03 - Gestão de dependências");
 
 /*
  * [ get composer ]
  */
-fullStackPHPClassSession("get composer", __LINE__);
+secaoAula("get composer", __LINE__);
 

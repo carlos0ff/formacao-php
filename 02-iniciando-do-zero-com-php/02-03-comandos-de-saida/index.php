@@ -1,38 +1,38 @@
 <?php
-require __DIR__ . '/../../fullstackphp/fsphp.php';
-fullStackPHPClassName("02.03 - Comandos de saída");
+require __DIR__ . '/../../suporte/bootstrap.php';
+tituloAula("02.03 - Comandos de saída");
 
 /**
  * [ echo ] https://php.net/manual/pt_BR/function.echo.php
  */
-fullStackPHPClassSession("echo", __LINE__);
+secaoAula("echo", __LINE__);
 
 
 /**
  * [ print ] https://php.net/manual/pt_BR/function.print.php
  */
-fullStackPHPClassSession("print", __LINE__);
+secaoAula("print", __LINE__);
 
 
 /**
  * [ print_r ] https://php.net/manual/pt_BR/function.print-r.php
  */
-fullStackPHPClassSession("print_r", __LINE__);
+secaoAula("print_r", __LINE__);
 
 
 /**
  * [ printf ] https://php.net/manual/pt_BR/function.printf.php
  */
-fullStackPHPClassSession("printf", __LINE__);
+secaoAula("printf", __LINE__);
 
 
 /**
  * [ vprintf ] https://php.net/manual/pt_BR/function.vprintf.php
  */
-fullStackPHPClassSession("vprintf", __LINE__);
+secaoAula("vprintf", __LINE__);
 
 
 /**
  * [ var_dump ] https://php.net/manual/pt_BR/function.var-dump.php
  */
-fullStackPHPClassSession("var_dump", __LINE__);
+secaoAula("var_dump", __LINE__);
