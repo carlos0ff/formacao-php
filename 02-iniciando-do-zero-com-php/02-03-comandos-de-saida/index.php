@@ -11,7 +11,7 @@ section("echo", __LINE__);
 echo "<h1>Olá mundo!</h1>";
 
 // Aspas simples exibem o texto literalmente: a variável NÃO é interpretada
-$nome = "Carlos";
+$nome = "Dev Fracassado";
 echo '<p>Olá, $nome</p>';
 
 // Aspas duplas interpretam a variável; as chaves deixam claro onde ela começa e termina
