@@ -4,10 +4,15 @@
 @import url('https://fonts.googleapis.com/css?family=Open+sans|Source+Code+Pro');
 
 :root {
-    --escuro: #1F2026;
-    --linha: #475163;
+    /* Paleta azul */
+    --eletrico: #3B46F2; /* Electric Blue: links e destaques */
+    --royal: #2635D9;    /* Royal Blue: bordas, tags e blocos de código */
+    --fundo: #F7F8FC;    /* Cool Gray: fundo da página */
+    --escuro: #1B2452;   /* Midnight Navy: linhas de seção e títulos */
+    --texto: #111111;    /* Preto: texto principal */
+    --linha: var(--royal);
+    --blue: var(--eletrico);
     --green: #35ba9b;
-    --blue: #3aadd9;
     --yellow: #f5b945;
     --red: #d94452;
 }
@@ -22,11 +27,16 @@ body {
     font-family: "Source Code Pro", serif;
     padding: 20px 20px 50px 20px;
     overflow-x: hidden;
-    color: #333333;
+    color: var(--texto);
+    background-color: var(--fundo);
 }
 
 a {
     color: var(--blue);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--escuro);
 }
 
 h1, h2, h3, h4, h5, h6, p, article, pre {
@@ -176,7 +186,7 @@ form label {
 
 form button:hover {
     color: #FFFFFF;
-    background-color: var(--green);
+    background-color: var(--eletrico);
 }
 
 .xdebug-var-dump {

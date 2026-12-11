@@ -38,6 +38,21 @@ echo "<p>2 + 3 = " . (2 + 3) . "</p>";
  */
 section("print", __LINE__);
 
+// print também é uma construção da linguagem e funciona de forma parecida com o echo
+print "<h2>Olá com print!</h2>";
+
+// Diferente do echo, print aceita apenas UM argumento (vírgulas geram erro de sintaxe)
+print "<p>Print exibe " . $nome . " usando concatenação</p>";
+
+// As regras de aspas são as mesmas: aspas duplas interpretam a variável
+print "<p>Aspas duplas no print: {$curso}</p>";
+
+// print sempre retorna 1, por isso pode ser usado dentro de expressões
+$retorno = print "<p>Esta linha foi exibida pelo print</p>";
+echo "<p>Valor retornado pelo print: {$retorno}</p>";
+
+// Na prática, echo é um pouco mais usado por aceitar vários argumentos e não ter retorno
+
 
 /**
  * [ print_r ] https://php.net/manual/pt_BR/function.print-r.php
