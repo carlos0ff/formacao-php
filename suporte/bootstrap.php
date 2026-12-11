@@ -35,7 +35,7 @@ echo "<link rel='stylesheet' href='../../suporte/estilo.css'/>",
 /**
  * [ Title Function ] Cria o título do arquivo para o browser
  */
-function tituloAula($className)
+function pageTitle($className)
 {
     echo "<title>{$className} | Formação PHP</title>";
 }
@@ -46,7 +46,7 @@ function tituloAula($className)
  * @var $color = red | green | yellow | blue
  * @var line = __LINE__
  */
-function secaoAula($session, $line, $color = null)
+function section($session, $line, $color = null)
 {
     $line = (!empty($line) ? " <span class='line-session'>| Linha {$line}</span>" : "");
     $session = (!empty($session) ? "[ {$session}{$line} ]" : "");

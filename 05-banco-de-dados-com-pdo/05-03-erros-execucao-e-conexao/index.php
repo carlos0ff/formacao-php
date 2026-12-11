@@ -1,22 +1,22 @@
 <?php
 require __DIR__ . '/../../suporte/bootstrap.php';
-tituloAula("05.03 - Errors, conexão e execução");
+pageTitle("05.03 - Errors, conexão e execução");
 
 /*
  * [ controle de erros ] http://php.net/manual/pt_BR/language.exceptions.php
  */
-secaoAula("controle de erros", __LINE__);
+section("controle de erros", __LINE__);
 
 
 /*
  * [ php data object ] Uma classe PDO para manipulação de banco de dados.
  * http://php.net/manual/pt_BR/class.pdo.php
  */
-secaoAula("php data object", __LINE__);
+section("php data object", __LINE__);
 
 
 /*
  * [ conexão com singleton ] Conextar e obter um objeto PDO garantindo instância única.
  * http://br.phptherightway.com/pages/Design-Patterns.html
  */
-secaoAula("conexão com singleton", __LINE__);
+section("conexão com singleton", __LINE__);

@@ -1,6 +1,6 @@
 <?php
 require __DIR__ . '/../../suporte/bootstrap.php';
-tituloAula("06.02 - Configurações do PHP");
+pageTitle("06.02 - Configurações do PHP");
 
 /*
  * [ allow_url_fopen | allow_url_include ] Com eles sua aplicação fica vulnerável a
@@ -9,7 +9,7 @@ tituloAula("06.02 - Configurações do PHP");
  * RFI: File Remote Inclusion
  * DoS: Denial of service
  */
-secaoAula("RFI and DoS", __LINE__);
+section("RFI and DoS", __LINE__);
 
 var_dump([
     "allow_url_fopen" => ini_get('allow_url_fopen'),
@@ -30,7 +30,7 @@ var_dump([
  * [ max_input_time ] É o tempo que o PHP interpreta dados vindos via GET ou POST. O padrão
  * é 60 segundos, e esse é um bom número devido ao tratamento da aplicação.
  */
-secaoAula("memory and time", __LINE__);
+section("memory and time", __LINE__);
 
 var_dump([
     "memory_get_peak_usage" => $mem = memory_get_peak_usage(),
@@ -53,7 +53,7 @@ var_dump([
  *
  * [ max_file_uploads ] Quantidade máxima de arquivos em UMA requisição
  */
-secaoAula("post and files", __LINE__);
+section("post and files", __LINE__);
 
 var_dump([
     "post_max_size" => ini_get("post_max_size"),
@@ -71,7 +71,7 @@ var_dump([
  * [ implicit_flush ] Em off para empurrar o buffering para o final da saída. Em on
  * para descarregar a cada echo, print, etc.
  */
-secaoAula("buffering", __LINE__);
+section("buffering", __LINE__);
 
 var_dump([
     "output_buffering" => ini_get("output_buffering"),
@@ -85,7 +85,7 @@ var_dump([
  *
  * [ realpath_cache_ttl ] É o tempo em segundos deste cache.
  */
-secaoAula("realpath", __LINE__);
+section("realpath", __LINE__);
 
 var_dump([
     "realpath_cache_size()" => realpath_cache_size(),
@@ -99,7 +99,7 @@ var_dump([
  * [ OPcache ] Um cache bytecode de scripts PHP pré-compilados em memória compartilhada
  * que elimina a necessidade do PHP carregar e analisar scripts em cada requisição.
  */
-secaoAula("opcache", __LINE__);
+section("opcache", __LINE__);
 
 var_dump(
     opcache_get_configuration(),

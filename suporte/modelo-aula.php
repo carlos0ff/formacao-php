@@ -1,8 +1,8 @@
 <?php
 require __DIR__ . '/../../suporte/bootstrap.php';
-tituloAula("CLASS_TITLE");
+pageTitle("CLASS_TITLE");
 
 /*
  * 
  */
-secaoAula("", __LINE__);
+section("", __LINE__);

@@ -1,6 +1,6 @@
 <?php
 require __DIR__ . '/../../suporte/bootstrap.php';
-tituloAula("04.06 - Interpretação e operações pt2");
+pageTitle("04.06 - Interpretação e operações pt2");
 
 require __DIR__ . "/source/autoload.php";
 
@@ -10,7 +10,7 @@ require __DIR__ . "/source/autoload.php";
  *
  * inacessível = propridade é privada ou não existe
  */
-secaoAula("__set", __LINE__);
+section("__set", __LINE__);
 
 
 /*
@@ -18,14 +18,14 @@ secaoAula("__set", __LINE__);
  * http://php.net/manual/pt_BR/language.oop5.overloading.php#object.get
  *
  */
-secaoAula("__get", __LINE__);
+section("__get", __LINE__);
 
 
 /*
  * [ isset ] Executada automaticamente quando um teste ISSET ou EMPTY é executado em uma propriedade inacessível
  * http://php.net/manual/pt_BR/language.oop5.overloading.php#object.isset
  */
-secaoAula("__isset", __LINE__);
+section("__isset", __LINE__);
 
 
 /*
@@ -33,18 +33,18 @@ secaoAula("__isset", __LINE__);
  * http://php.net/manual/pt_BR/language.oop5.overloading.php#object.call
  *
  */
-secaoAula("__call", __LINE__);
+section("__call", __LINE__);
 
 
 /*
  * [ unset ] Executada automaticamente quando se tenta usar unset em uma propriedade inacessível
  * http://php.net/manual/pt_BR/language.oop5.overloading.php#object.unset
  */
-secaoAula("__toString", __LINE__);
+section("__toString", __LINE__);
 
 
 /*
  * [ unset ] Executada automaticamente quando se tenta usar unset em uma propriedade inacessível
  * http://php.net/manual/pt_BR/language.oop5.overloading.php#object.unset
  */
-secaoAula("__unset", __LINE__);
+section("__unset", __LINE__);

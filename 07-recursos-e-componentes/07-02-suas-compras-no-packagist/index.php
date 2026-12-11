@@ -1,13 +1,13 @@
 <?php
 require __DIR__ . '/../../suporte/bootstrap.php';
-tituloAula("07.02 - Suas compras no packagist");
+pageTitle("07.02 - Suas compras no packagist");
 
 require __DIR__ . "/../source/autoload.php";
 
 /*
  * [ guide ] https://packagist.org/
  */
-secaoAula("guide", __LINE__);
+section("guide", __LINE__);
 
 ?>
 <article class="trigger">

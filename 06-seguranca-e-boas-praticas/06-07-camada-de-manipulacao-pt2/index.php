@@ -1,13 +1,13 @@
 <?php
 require __DIR__ . '/../../suporte/bootstrap.php';
-tituloAula("06.07 - Camada de manipulação pt2");
+pageTitle("06.07 - Camada de manipulação pt2");
 
 require __DIR__ . "/../source/autoload.php";
 
 /*
  * [ string helpers ] Funções para sintetizar rotinas com strings
  */
-secaoAula("string", __LINE__);
+section("string", __LINE__);
 
 $string = "Essa é uma string, nela temos um under_score e um guarda-chuva!";
 
