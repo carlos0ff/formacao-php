@@ -19,11 +19,12 @@ set_error_handler("errorHandler");
  * [ php config ] Altera modo de erro e exibição do var_dump.
  * display_errors: Erros devem ser exibidos.
  * error_reporting: Todos os tipos de erros
- * overload_var_dump: Omitir a linha de caminho do var_dump.
+ * html_errors: Ativa a saída em HTML, usada pelo Xdebug para estilizar o var_dump.
+ * O Xdebug precisa estar em modo develop (xdebug.mode=develop) ao iniciar o servidor.
  */
 ini_set("display_errors", 1);
 ini_set("error_reporting", E_ALL);
-ini_set('xdebug.overload_var_dump', 1);
+ini_set("html_errors", 1);
 
 /**
  * [ interface ] Estilo e ícone

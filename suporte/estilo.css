@@ -192,6 +192,7 @@ form button:hover {
 .xdebug-var-dump {
     overflow: auto;
     background: rgba(0, 0, 0, 0.05);
+    border-left: 5px solid var(--escuro);
     margin: 20px 0;
     padding: 20px;
     -webkit-border-radius: 4px;
@@ -203,4 +204,9 @@ form button:hover {
     font-family: "Source Code Pro", serif;
     font-size: 0.8em;
     margin: 0;
+}
+
+/* Esconde o caminho do arquivo e a linha que o Xdebug 3 coloca no topo do var_dump */
+.xdebug-var-dump > small:first-child {
+    display: none;
 }

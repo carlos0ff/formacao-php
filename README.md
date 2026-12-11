@@ -17,6 +17,16 @@
 
 Repositório dedicado aos estudos de PHP, desde os fundamentos da linguagem até conceitos avançados, com exemplos práticos e exercícios desenvolvidos durante o aprendizado, sem uso de IA.
 
+## Como rodar
+
+Na raiz do projeto, suba o servidor embutido do PHP com o Xdebug em modo `develop` (deixa o `var_dump` formatado):
+
+```bash
+php -d xdebug.mode=develop -S 127.0.0.1:8080 -t .
+```
+
+Depois abra a aula no navegador, por exemplo: http://127.0.0.1:8080/02-iniciando-do-zero-com-php/02-03-comandos-de-saida/
+
 ## Autor 👨‍💻
 
 | [<img src="https://avatars.githubusercontent.com/u/49466705?s=115" width="115" /><br /><sub>@carlos0ff</sub>](https://github.com/carlos0ff) |
