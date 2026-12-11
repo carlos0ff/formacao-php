@@ -13,7 +13,7 @@ header("Content-Type: text/html; charset=utf-8");
  * Define a função para output de erros.
  */
 date_default_timezone_set("America/Sao_Paulo");
-set_error_handler("exibirErro");
+set_error_handler("errorHandler");
 
 /**
  * [ php config ] Altera modo de erro e exibição do var_dump.
@@ -58,7 +58,7 @@ function section($session, $line, $color = null)
 /**
  * [ Default errors ] Função para exibir erros do PHP
  */
-function exibirErro($error, $message, $file, $line)
+function errorHandler($error, $message, $file, $line)
 {
     $color = ($error == E_USER_ERROR ? "red" : "yellow");
     echo "<div class='trigger' style='border-color: var(--{$color}); color:var(--{$color});'>[ Linha {$line} ] {$message}<small>{$file}</small></div>";
