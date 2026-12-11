@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="268" viewBox="0 0 1170 268" role="img" aria-label="Formação PHP: dos fundamentos ao avançado">
+  <title>Formação PHP: dos fundamentos ao avançado</title>
+  <style>
+    .mono { font-family: "JetBrains Mono", Consolas, Menlo, "Source Code Pro", monospace; }
+  </style>
+
+  <!-- Cartão com o logo do PHP: sombra preta deslocada + cartão branco -->
+  <rect x="22" y="37" width="228" height="225" rx="22" fill="#111111"/>
+  <rect x="8" y="25" width="228" height="225" rx="22" fill="#FFFFFF" stroke="#111111" stroke-width="8"/>
+  <ellipse cx="122" cy="138" rx="85" ry="45" fill="#777BB4"/>
+  <text x="122" y="158" text-anchor="middle" fill="#FFFFFF"
+        font-family="Verdana, 'Segoe UI', Arial, sans-serif" font-size="60" font-weight="700" font-style="italic">php</text>
+
+  <!-- Ponto laranja -->
+  <circle cx="295" cy="140" r="15" fill="#FF6A13" stroke="#111111" stroke-width="4"/>
+
+  <!-- Textos -->
+  <text class="mono" x="360" y="23" fill="#6B6B6B" font-size="20" letter-spacing="5"
+        textLength="435" lengthAdjust="spacingAndGlyphs">DOS FUNDAMENTOS AO AVANÇADO</text>
+  <text class="mono" x="356" y="140" fill="#111111" font-size="112" font-weight="800" stroke="#111111" stroke-width="3"
+        textLength="800" lengthAdjust="spacingAndGlyphs">Formação PHP</text>
+  <text class="mono" x="358" y="202" fill="#222222" font-size="28"
+        textLength="760" lengthAdjust="spacingAndGlyphs"><tspan fill="#FF6A13" font-weight="700">//</tspan> Estudos e exercícios práticos, sem uso de IA</text>
+</svg>

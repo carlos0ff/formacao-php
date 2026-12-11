@@ -27,10 +27,11 @@ ini_set("error_reporting", E_ALL);
 ini_set("html_errors", 1);
 
 /**
- * [ interface ] Estilo e ícone
+ * [ interface ] Estilo, ícone e banner (versão SVG do banner do README, sem fundo)
  */
 echo "<link rel='stylesheet' href='../../suporte/estilo.css'/>",
-"<link rel='icon' href='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐘</text></svg>'/>";
+"<link rel='icon' href='../../suporte/icone.svg'/>",
+"<img class='logo' src='../../suporte/banner.svg' alt='Formação PHP: dos fundamentos ao avançado'/>";
 
 
 /**

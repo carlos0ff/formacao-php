@@ -39,6 +39,14 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--escuro);
 }
 
+/* Banner exibido no topo de todas as aulas */
+.logo {
+    display: block;
+    width: 100%;
+    max-width: 640px;
+    margin: 10px auto 40px auto;
+}
+
 h1, h2, h3, h4, h5, h6, p, article, pre {
     margin: 20px 0;
     padding-left: 10px;
