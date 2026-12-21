@@ -1,0 +1,46 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title">
+<title id="title">Formação PHP — Dos fundamentos ao projeto MVC</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".25"><stop stop-color="#0c1430"/><stop offset=".62" stop-color="#192456"/><stop offset="1" stop-color="#373481"/></linearGradient>
+  <linearGradient id="cover" x2=".85" y2=".9"><stop stop-color="#969fff"/><stop offset="1" stop-color="#5a50e2"/></linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.6" fill="#a0acf8" opacity=".26"/></pattern>
+  <g id="book">
+    <path d="M-134 0L0 64 134 0V19L0 84-134 19Z" fill="#27205e"/>
+    <path d="M-129 3L0 65 129 3V15L0 78-129 15Z" fill="#dedfff"/>
+    <path d="M0 65L129 3V15L0 78Z" fill="#a7b0f5"/>
+    <path d="M-134 0L0-64 134 0 0 65Z" fill="currentColor" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M-134 0L0 65V84L-134 19Z" fill="currentColor"/>
+    <path d="M-134 0L0 65V84L-134 19Z" fill="#15144b" opacity=".35"/>
+  </g>
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference){
+  .top{animation:lift 5s ease-in-out infinite}
+  .mid{animation:lift 5s .12s ease-in-out infinite}
+  .code{animation:draw 5s ease-in-out infinite}
+  .star{animation:blink 2.5s ease-in-out infinite}
+  @keyframes lift{0%,75%,100%{transform:translateY(0)}32%,44%{transform:translateY(-12px)}}
+  @keyframes draw{0%,12%,100%{stroke-dashoffset:0}25%{stroke-dashoffset:100}55%,95%{stroke-dashoffset:0}}
+  @keyframes blink{50%{opacity:.23}}
+}
+</style>
+<rect width="1120" height="300" rx="26" fill="url(#bg)"/>
+<rect x="625" y="12" width="480" height="276" fill="url(#dots)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+  <text x="57" y="153" font-size="88" font-weight="bold" letter-spacing="-4" fill="#f6f7ff">Formação <tspan fill="#aab1ff">PHP</tspan></text>
+  <text x="61" y="218" font-size="29" fill="#d2dafa">Dos fundamentos ao projeto MVC</text>
+</g>
+<g transform="translate(867 110)">
+  <g transform="translate(0 72)"><use xlink:href="#book" color="#4975d8"/></g>
+  <g transform="translate(0 36)"><g class="mid"><use xlink:href="#book" color="#38c7c6"/>
+    <path d="M56 40L78 29V60L67 57 56 71Z" fill="#ffb054"/></g></g>
+  <g class="top"><use xlink:href="#book" color="#7669ef"/>
+    <path d="M-134 0L0-64 134 0 0 65Z" fill="url(#cover)"/>
+    <g class="code" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="100 100">
+      <path pathLength="100" d="M-32-13L-57 0-32 13"/>
+      <path pathLength="100" d="M12-22L-12 22"/>
+      <path pathLength="100" d="M32-13L57 0 32 13"/>
+    </g>
+  </g>
+  <path class="star" fill="#ffc373" d="M-136-59Q-135-42-119-41Q-135-40-136-23Q-138-40-153-41Q-138-42-136-59M148 71Q150 84 162 85Q149 86 148 99Q146 86 134 85Q146 84 148 71"/>
+</g></svg>
