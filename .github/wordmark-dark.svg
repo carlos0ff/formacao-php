@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="890" height="194" viewBox="0 0 890 194" role="img" aria-label="Formação PHP — Fundamentos de PHP e arquitetura MVC">
+<svg xmlns="http://www.w3.org/2000/svg" width="890" height="175" viewBox="0 0 890 175" role="img" aria-label="Formação PHP — Fundamentos de PHP e arquitetura MVC">
 <style>
 @media(prefers-reduced-motion:no-preference){
   .symbol{animation:lift 5s ease-in-out infinite}
@@ -9,5 +9,5 @@
 </style>
 <g transform="translate(35 31.5)" stroke-linecap="round" stroke-linejoin="round"><g class="symbol"><path d="M50 30Q30 15 6 22V79Q30 72 50 87Q70 72 94 79V22Q70 15 50 30Z" fill="#f1f4ff"/><path d="M50 31V86" stroke="#0d1117" stroke-width="5"/><path d="M17 8Q33 7 46 17V72Q34 62 17 62ZM83 8Q67 7 54 17V72Q66 62 83 62Z" fill="#a4adff"/><path d="M34 31L24 39 34 47M66 31L76 39 66 47" fill="none" stroke="#0d1117" stroke-width="5"/></g></g>
 <text x="158" y="113.5" font-family="Arial, Helvetica, sans-serif" font-size="100" font-weight="900" letter-spacing="-3" textLength="697" lengthAdjust="spacingAndGlyphs" fill="#f1f4ff">Formação <tspan class="accent" fill="#a4adff">PHP</tspan></text>
-<text x="41" y="180" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="400" fill="#eff6ff">Fundamentos de PHP e arquitetura MVC</text>
+<text x="506.5" y="159" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="400" fill="#eff6ff">Fundamentos de PHP e arquitetura MVC</text>
 </svg>
