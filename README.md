@@ -27,7 +27,9 @@
   <a href="#licença">Licença</a>
 </p>
 
-O **Formação PHP** reúne meus estudos da linguagem, dos primeiros comandos de saída à construção de um site com arquitetura MVC. Desenvolvo os exercícios sem uso de IA para praticar a escrita, a leitura e a depuração do código.
+O **Formação PHP** reúne meus estudos da linguagem, dos primeiros comandos de saída à construção de um site com arquitetura MVC. Desenvolvo os exercícios para praticar a escrita, a leitura e a depuração do código.
+
+> **Uso de IA** — Desenvolvo o código do projeto sem IA. Usei IA para criar as imagens e editar este README.
 
 ## Primeira aula
 
