@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="890" height="163" viewBox="0 0 890 163" role="img" aria-label="Formação PHP">
+<style>
+@media(prefers-reduced-motion:no-preference){
+  .symbol{animation:lift 5s ease-in-out infinite}
+  .accent{animation:glint 5s ease-in-out infinite}
+  @keyframes lift{0%,35%,100%{transform:translateY(0)}15%{transform:translateY(-6px)}}
+  @keyframes glint{0%,16%,52%,100%{fill:#514bca}31%{fill:#172039}}
+}
+</style>
+<g transform="translate(35 31.5)" stroke-linecap="round" stroke-linejoin="round"><g class="symbol"><path d="M50 30Q30 15 6 22V79Q30 72 50 87Q70 72 94 79V22Q70 15 50 30Z" fill="#172039"/><path d="M50 31V86" stroke="#fff" stroke-width="5"/><path d="M17 8Q33 7 46 17V72Q34 62 17 62ZM83 8Q67 7 54 17V72Q66 62 83 62Z" fill="#514bca"/><path d="M34 31L24 39 34 47M66 31L76 39 66 47" fill="none" stroke="#fff" stroke-width="5"/></g></g>
+<text x="158" y="113.5" font-family="Arial, Helvetica, sans-serif" font-size="100" font-weight="900" letter-spacing="-3" textLength="697" lengthAdjust="spacingAndGlyphs" fill="#172039">Formação <tspan class="accent" fill="#514bca">PHP</tspan></text>
+</svg>

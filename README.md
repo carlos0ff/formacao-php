@@ -1,31 +1,18 @@
 <p align="center">
-  <img src="./.github/formacao-php-banner.svg" width="100%" alt="Formação PHP — Dos fundamentos ao projeto MVC">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/wordmark-dark.svg">
+    <img src="./.github/wordmark.svg" width="640" alt="Formação PHP">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/carlos0ff/formacao-php/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/formacao-php?style=for-the-badge&color=e3b341&labelColor=1f2328&label=STARS&logo=github" alt="Stars"></a>
-  <a href="https://github.com/carlos0ff/formacao-php/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/formacao-php?style=for-the-badge&color=2f81f7&labelColor=1f2328&label=FORKS&logo=git&logoColor=F05032" alt="Forks"></a>
-  <a href="https://github.com/carlos0ff/formacao-php/issues"><img src="https://img.shields.io/github/issues/carlos0ff/formacao-php?style=for-the-badge&color=3fb950&labelColor=1f2328&label=ISSUES&logo=github" alt="Issues"></a>
+  <a href="https://github.com/carlos0ff/formacao-php/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/formacao-php?labelColor=1f2328&style=for-the-badge&color=e3b341&label=STARS&logo=github" alt="Stars"></a>
+  <a href="https://github.com/carlos0ff/formacao-php/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/formacao-php?labelColor=1f2328&style=for-the-badge&color=2f81f7&label=FORKS&logo=git" alt="Forks"></a>
+  <a href="https://github.com/carlos0ff/formacao-php/issues"><img src="https://img.shields.io/github/issues/carlos0ff/formacao-php?labelColor=1f2328&style=for-the-badge&color=3fb950&label=ISSUES&logo=github" alt="Issues"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/static/v1?label=LICENSE&message=MIT&style=for-the-badge&color=f0883e&labelColor=1f2328&logo=opensourceinitiative" alt="Licença: MIT"></a>
-  <img src="https://img.shields.io/static/v1?label=Linguagem&message=PHP&style=for-the-badge&color=777BB4&labelColor=1f2328&logo=php" alt="Linguagem: PHP">
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/Composer-785437?style=for-the-badge&logo=composer&logoColor=white" alt="Composer">
-  <img src="https://img.shields.io/badge/PDO-384975?style=for-the-badge&logo=php&logoColor=white" alt="PDO">
-  <img src="https://img.shields.io/badge/Xdebug-176690?style=for-the-badge&logo=php&logoColor=white" alt="Xdebug">
-  <img src="https://img.shields.io/badge/HTML5-D84723?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
-</p>
-
-<p align="center">
-  <a href="#primeira-aula">Primeira aula</a> ·
-  <a href="#trilha-de-estudos">Trilha de estudos</a> ·
-  <a href="#arquivos-de-apoio">Arquivos de apoio</a> ·
-  <a href="#autor">Autor</a> ·
-  <a href="#licença">Licença</a>
-</p>
+# Formação PHP
 
 O **Formação PHP** reúne meus estudos da linguagem, dos primeiros comandos de saída à construção de um site com arquitetura MVC. Desenvolvo os exercícios para praticar a escrita, a leitura e a depuração do código.
 
