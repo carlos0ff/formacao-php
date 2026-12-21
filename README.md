@@ -6,10 +6,16 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/PHP-555F99?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
   <a href="https://github.com/carlos0ff/formacao-php/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/formacao-php?labelColor=1f2328&style=for-the-badge&color=e3b341&label=STARS&logo=github" alt="Stars"></a>
+  <img src="https://img.shields.io/badge/Composer-674D34?style=for-the-badge&logo=composer&logoColor=white" alt="Composer">
   <a href="https://github.com/carlos0ff/formacao-php/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/formacao-php?labelColor=1f2328&style=for-the-badge&color=2f81f7&label=FORKS&logo=git" alt="Forks"></a>
+  <img src="https://img.shields.io/badge/PDO-555F99?style=for-the-badge&logo=php&logoColor=white" alt="PDO">
   <a href="https://github.com/carlos0ff/formacao-php/issues"><img src="https://img.shields.io/github/issues/carlos0ff/formacao-php?labelColor=1f2328&style=for-the-badge&color=3fb950&label=ISSUES&logo=github" alt="Issues"></a>
+  <img src="https://img.shields.io/badge/Xdebug-224A73?style=for-the-badge&logo=php&logoColor=white" alt="Xdebug">
   <a href="./LICENSE"><img src="https://img.shields.io/static/v1?label=LICENSE&message=MIT&style=for-the-badge&color=f0883e&labelColor=1f2328&logo=opensourceinitiative" alt="Licença: MIT"></a>
+  <img src="https://img.shields.io/badge/HTML5-C94120?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
 </p>
 
 # Formação PHP
