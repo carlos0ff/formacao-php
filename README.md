@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PHP%208.4-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP 8.4">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
   <img src="https://img.shields.io/badge/Composer-785437?style=for-the-badge&logo=composer&logoColor=white" alt="Composer">
   <img src="https://img.shields.io/badge/PDO-384975?style=for-the-badge&logo=php&logoColor=white" alt="PDO">
   <img src="https://img.shields.io/badge/Xdebug-176690?style=for-the-badge&logo=php&logoColor=white" alt="Xdebug">
