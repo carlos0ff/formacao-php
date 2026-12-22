@@ -91,15 +91,15 @@ section("printf", __LINE__);
 // printf usa um modelo com marcadores: cada %s é trocado por uma string, na ordem
 $tag = "<span class='tag'>#BoraProgramar!</span>";
 $article = "<article><h1>%s</h1><p>%s</p></article>";
+
 $title = "Olá, {$nome}! {$tag}";
+
 $subtitle = "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
  industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it
  to make a type specimen book.";
 
 // printf exibe o resultado direto na tela
 printf($article, $title, $subtitle);
-
-// sprintf faz a mesma troca, mas RETORNA o texto (útil para guardar em variável)
 echo sprintf($article, $title, $subtitle);
 
 
@@ -123,9 +123,7 @@ echo vsprintf($company, $array);
  */
 section("var_dump", __LINE__);
 
-// var_dump mostra tipo e tamanho de cada valor: é o comando mais usado para depurar
-// Aceita vários argumentos e exibe cada um separadamente
-// Com o Xdebug em modo develop, a saída vem formatada em HTML com cores
+
 var_dump(
     $array,
     $nome,
