@@ -1,5 +1,5 @@
 <?php
-require __DIR__ . '/../../suporte/bootstrap.php';
+require __DIR__ . '/../../source/bootstrap.php';
 pageTitle("04.06 - Interpretação e operações pt2");
 
 require __DIR__ . "/source/autoload.php";

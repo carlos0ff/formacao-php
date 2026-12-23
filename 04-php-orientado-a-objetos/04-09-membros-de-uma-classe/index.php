@@ -1,5 +1,5 @@
 <?php
-require __DIR__ . '/../../suporte/bootstrap.php';
+require __DIR__ . '/../../source/bootstrap.php';
 pageTitle("04.09 - Membros de uma classe");
 
 require __DIR__ . "/source/autoload.php";

@@ -1,5 +1,5 @@
 <?php
-require __DIR__ . '/../../suporte/bootstrap.php';
+require __DIR__ . '/../../source/bootstrap.php';
 pageTitle("04.11 - Contratos com interfaces");
 
 require __DIR__ . "/source/autoload.php";

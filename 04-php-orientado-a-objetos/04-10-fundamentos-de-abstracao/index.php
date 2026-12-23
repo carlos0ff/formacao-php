@@ -1,5 +1,5 @@
 <?php
-require __DIR__ . '/../../suporte/bootstrap.php';
+require __DIR__ . '/../../source/bootstrap.php';
 pageTitle("04.10 - Fundamentos da abstração");
 
 require __DIR__ . "/source/autoload.php";
