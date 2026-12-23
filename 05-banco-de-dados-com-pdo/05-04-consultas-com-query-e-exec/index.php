@@ -1,5 +1,5 @@
 <?php
-require __DIR__ . '/../../suporte/bootstrap.php';
+require __DIR__ . '/../../source/bootstrap.php';
 pageTitle("05.04 - Consultas com query e exec");
 
 require __DIR__ . "/../source/autoload.php";

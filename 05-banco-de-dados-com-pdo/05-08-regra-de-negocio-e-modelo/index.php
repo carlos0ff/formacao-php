@@ -1,5 +1,5 @@
 <?php
-require __DIR__ . '/../../suporte/bootstrap.php';
+require __DIR__ . '/../../source/bootstrap.php';
 pageTitle("05.08 - Regra de negócio e modelo");
 
 require __DIR__ . "/../source/autoload.php";

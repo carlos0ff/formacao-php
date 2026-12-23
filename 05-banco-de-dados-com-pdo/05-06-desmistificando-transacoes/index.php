@@ -1,5 +1,5 @@
 <?php
-require __DIR__ . '/../../suporte/bootstrap.php';
+require __DIR__ . '/../../source/bootstrap.php';
 pageTitle("05.06 - Desmistificando transações");
 
 require __DIR__ . "/../source/autoload.php";

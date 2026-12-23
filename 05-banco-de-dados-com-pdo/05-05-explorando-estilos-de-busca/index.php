@@ -1,5 +1,5 @@
 <?php
-require __DIR__ . '/../../suporte/bootstrap.php';
+require __DIR__ . '/../../source/bootstrap.php';
 pageTitle("05.05 - Explorando estilos de busca");
 
 require __DIR__ . "/../source/autoload.php";
