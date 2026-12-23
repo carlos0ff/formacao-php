@@ -1,5 +1,5 @@
 <?php
-require __DIR__ . '/../../suporte/bootstrap.php';
+require __DIR__ . '/../../source/bootstrap.php';
 pageTitle("02.04 - Variáveis e tipos de dados");
 
 /**
