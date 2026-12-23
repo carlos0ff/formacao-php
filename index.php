@@ -1,57 +1,121 @@
 
-<body class="min-h-screen bg-[#F5F6FA] font-mono text-[#151515] antialiased">
+<?php
 
-    <main class="mx-auto max-w-5xl space-y-4 px-6 py-10">
+// Código de navegação gerado com auxílio de IA.
 
-        <?php foreach ($modules as $index => $module): ?>
+error_reporting(E_ALL);
+ini_set('display_errors', '1');
 
-            <details
-                class="group"
-                <?= $index === 0 ? 'open' : '' ?>
-            >
+function formatTitle(string $name): string
+{
+    $name = preg_replace('/^(\d+)-(\d+)-/', '$1.$2 — ', $name);
+    $name = preg_replace('/^(\d+)-/', '$1 — ', $name);
 
-                <summary class="flex cursor-pointer list-none items-center gap-3 rounded-sm bg-[#1B214D] px-4 py-3 text-sm text-white transition hover:bg-[#282F63]">
+    return ucfirst(str_replace('-', ' ', $name));
+}
 
-                    <i data-lucide="folder"
-                       class="size-4 shrink-0"></i>
+function escape(string $value): string
+{
+    return htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
+}
 
-                    <span class="flex-1">
-                        <?= escape($module['title']) ?>
-                    </span>
+$modules = [];
 
-                    <i data-lucide="chevron-down"
-                       class="size-4 transition-transform group-open:rotate-180"></i>
+foreach (glob(__DIR__ . '/*', GLOB_ONLYDIR) ?: [] as $directory) {
+    $name = basename($directory);
 
+    if (!preg_match('/^\d+-/', $name)) {
+        continue;
+    }
+
+    $lessons = [];
+
+    $iterator = new RecursiveIteratorIterator(
+        new RecursiveCallbackFilterIterator(
+            new RecursiveDirectoryIterator(
+                $directory,
+                FilesystemIterator::SKIP_DOTS
+            ),
+            static fn ($file) => !$file->isDir() || !in_array(
+                $file->getFilename(),
+                ['vendor', 'node_modules', '.git'],
+                true
+            )
+        )
+    );
+
+    foreach ($iterator as $file) {
+        if ($file->getFilename() !== 'index.php') {
+            continue;
+        }
+
+        $path = substr(
+            $file->getPathname(),
+            strlen(__DIR__) + 1
+        );
+
+        $lessons[] = [
+            'title' => formatTitle(basename(dirname($path))),
+            'url' => '/' . implode('/', array_map(
+                'rawurlencode',
+                explode('/', $path)
+            )),
+        ];
+    }
+
+    usort($lessons, fn ($a, $b) =>
+        strnatcasecmp($a['url'], $b['url'])
+    );
+
+    $modules[$name] = $lessons;
+}
+
+uksort($modules, 'strnatcasecmp');
+
+?>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Formação PHP</title>
+
+    <link rel="icon" href="/suporte/icone.svg">
+    <link rel="stylesheet" href="/suporte/estilo.css">
+</head>
+
+<body class="dashboard">>
+
+    <main>
+
+        <?php foreach ($modules as $name => $lessons): ?>
+
+            <details>
+
+                <summary>
+                    <?= escape(formatTitle($name)) ?>
                 </summary>
 
-                <div class="space-y-3 py-5">
+                <div class="lessons">
 
-                    <?php foreach ($module['lessons'] as $lesson): ?>
+                    <?php foreach ($lessons as $lesson): ?>
 
                         <a
+                            class="lesson"
                             href="<?= escape($lesson['url']) ?>"
                             target="_blank"
                             rel="noopener noreferrer"
-                            class="flex items-center gap-3 border-l-4 border-[#3434E8] px-3 py-2 text-sm transition hover:bg-[#E8EAF5] hover:text-[#3434E8]"
                         >
-
-                            <i data-lucide="file-code"
-                               class="size-4 shrink-0 text-[#1B214D]"></i>
-
-                            <span class="flex-1">
-                                <?= escape($lesson['title']) ?>
-                            </span>
-
-                            <i data-lucide="arrow-up-right"
-                               class="size-4 text-[#1B214D]"></i>
-
+                            <?= escape($lesson['title']) ?>
+                            <span>↗</span>
                         </a>
 
                     <?php endforeach; ?>
 
-                    <?php if (empty($module['lessons'])): ?>
+                    <?php if (empty($lessons)): ?>
 
-                        <p class="border-l-4 border-[#3434E8] px-3 text-sm text-gray-500">
+                        <p class="empty">
                             Nenhuma aula disponível.
                         </p>
 
@@ -63,10 +127,13 @@
 
         <?php endforeach; ?>
 
+        <?php if (empty($modules)): ?>
+
+            <p>Nenhum módulo encontrado.</p>
+
+        <?php endif; ?>
+
     </main>
 
-    <script>
-        lucide.createIcons();
-    </script>
-
 </body>
+</html>
