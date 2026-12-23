@@ -1,6 +1,6 @@
 <?php
-require __DIR__ . '/../../suporte/bootstrap.php';
-echo pageTitle("02.05 - Operadores na prática");
+require __DIR__ . '/../../source/bootstrap.php';
+pageTitle("02.05 - Operadores na prática");
 
 /**
  * [ operadores ] https://php.net/manual/pt_BR/language.operators.php
