@@ -1,0 +1,78 @@
+/** Formação PHP | Estilos globais unificados com auxílio de IA. */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Source+Code+Pro:wght@400;500;600;700&display=swap');
+:root {
+    --eletrico:#3B46F2; --royal:#2635D9; --fundo:#F7F8FC; --escuro:#1B2452; --texto:#111111;
+    --linha:var(--royal); --blue:var(--eletrico); --green:#35BA9B; --yellow:#F5B945; --red:#D94452;
+    --muted:#64748B; --white:#FFFFFF; --surface:#E8EAF5; --surface-hover:#DCE0F2; --primary-hover:#282F63;
+    --font-code:'Source Code Pro',Consolas,monospace; --font-sans:'Open Sans',sans-serif;
+    --radius:4px; --transition:0.2s;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body { min-height:100vh; padding:20px 20px 50px; overflow-x:hidden; font-family:var(--font-code); color:var(--texto); background:var(--fundo); }
+a { color:var(--blue); }
+h1,h2,h3,h4,h5,h6 { color:var(--escuro); }
+h1,h2,h3,h4,h5,h6,p,article,pre { margin:20px 0; padding-left:10px; border-left:5px solid var(--linha); }
+p { font-size:.875em; margin:10px 0; }
+::selection { background:var(--royal); color:var(--white); }
+.logo { display:block; width:100%; max-width:640px; height:auto; object-fit:contain; margin:10px auto 40px; }
+.tag { display:inline-block; padding:3px 10px 4px; font-family:var(--font-code); font-size:.75rem; color:var(--white); background:var(--linha); border-radius:var(--radius); vertical-align:middle; white-space:nowrap; }
+.trigger { padding:15px; margin:20px 0; font-size:.9em; font-weight:bold; border:1px solid #ccc; border-radius:var(--radius); overflow-wrap:anywhere; }
+.trigger small { display:block; margin-top:7px; font-size:.75em; }
+.trigger.accept { color:var(--green); border-color:var(--green); }
+.trigger.warning { color:var(--yellow); border-color:var(--yellow); }
+.trigger.error { color:var(--red); border-color:var(--red); }
+.code { padding:20px; font-family:var(--font-code); font-size:.8rem; color:var(--white); background:var(--linha); border-radius:var(--radius); vertical-align:middle; overflow-x:auto; }
+.code *:first-child { margin-top:0; }
+.line { display:block; padding:10px; margin:30px 0; background:var(--escuro); }
+.line-session { color:rgba(255,255,255,.5); }
+.line:first-of-type { margin-top:0; }
+form { padding:20px; background:rgba(0,0,0,.05); border-radius:var(--radius); border-left:5px solid var(--linha); }
+form input { display:block; width:100%; padding:10px; margin:10px 0; font-family:var(--font-sans); font-size:1em; border:1px solid var(--linha); border-radius:var(--radius); }
+form input:focus { outline:2px solid var(--eletrico); outline-offset:2px; }
+.col2 { display:flex; justify-content:space-between; gap:20px; }
+.col2 input { flex:1; min-width:0; }
+form button { display:block; width:100%; padding:15px; margin:10px 0; font-size:1em; font-weight:bold; border:0; border-radius:var(--radius); transition:var(--transition); cursor:pointer; }
+form button:hover { color:var(--white); background:var(--eletrico); }
+form label { display:block; padding:20px; background:var(--white); border-radius:var(--radius); }
+.php-dump,.xdebug-var-dump { display:block; width:100%; margin:20px 0; padding:20px; border-left:5px solid var(--eletrico); border-radius:var(--radius); font-family:var(--font-code); font-size:.8rem; line-height:1.7; white-space:pre-wrap; overflow-wrap:anywhere; overflow-x:auto; tab-size:4; }
+.php-dump { background:var(--escuro); color:#E2E8F0; }
+.php-dump .dump-string { color:#86EFAC; }
+.php-dump .dump-type { color:#C4B5FD; font-weight:600; }
+.php-dump .dump-value { color:#FBBF24; }
+.xdebug-var-dump { background:var(--surface); color:var(--texto); border-left-color:var(--royal); }
+.xdebug-var-dump * { font-family:inherit; font-size:inherit; margin:0; }
+.xdebug-var-dump > small:first-child { display:none; }
+.xdebug-var-dump:has(> small:first-child + b) { padding-top:0; }
+.xdebug-var-dump b { font-weight:600; }
+body.dashboard { padding:0; font-size:14px; }
+.dashboard main { width:100%; max-width:1200px; margin:40px auto; padding:0 20px; }
+.dashboard details { margin-bottom:16px; }
+.dashboard summary { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:14px 16px; background:var(--escuro); color:var(--white); border-radius:var(--radius); cursor:pointer; list-style:none; transition:background var(--transition); }
+.dashboard summary::-webkit-details-marker { display:none; }
+.dashboard summary::marker { content:''; }
+.dashboard summary::after { content:'+'; font-size:18px; flex-shrink:0; }
+.dashboard details[open] > summary::after { content:'−'; }
+.dashboard summary:hover { background:var(--primary-hover); }
+.dashboard .lessons { display:flex; flex-direction:column; gap:8px; padding:12px 0 4px; }
+.dashboard .lesson { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px 14px; background:var(--surface); color:var(--texto); border-left:4px solid var(--linha); border-radius:var(--radius); text-decoration:none; transition:background var(--transition),color var(--transition); }
+.dashboard .lesson:hover { background:var(--surface-hover); color:var(--eletrico); }
+.dashboard .lesson span { flex-shrink:0; }
+.dashboard .empty { padding:10px; color:var(--muted); border:0; }
+.lesson-navigation { display:flex; align-items:center; justify-content:flex-start; width:100%; margin-bottom:10px; }
+.btn-back { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:10px 16px; background:var(--escuro); color:var(--white); border:0; border-radius:var(--radius); font-family:var(--font-code); font-size:.8rem; font-weight:500; text-decoration:none; white-space:nowrap; cursor:pointer; transition:background var(--transition),color var(--transition); }
+.btn-back svg { width:16px; height:16px; flex-shrink:0; }
+.btn-back:hover { background:var(--royal); color:var(--white); }
+.btn-back:active { background:var(--eletrico); }
+.btn-back:focus-visible,.dashboard summary:focus-visible,.dashboard .lesson:focus-visible { outline:2px solid var(--eletrico); outline-offset:3px; }
+@media(max-width:600px) {
+    body { padding:15px 15px 30px; }
+    .logo { margin:20px auto 30px; }
+    .dashboard main { margin:20px auto; padding:0 15px; }
+    .dashboard summary { padding:12px; }
+    .dashboard .lesson { padding:10px 12px; font-size:.8rem; }
+    .col2 { flex-direction:column; gap:0; }
+    .php-dump,.xdebug-var-dump { padding:12px; font-size:.75rem; }
+    .btn-back { padding:8px 12px; font-size:.75rem; }
+    .lesson-navigation { margin-bottom:15px; }
+}
+@media(prefers-reduced-motion:reduce) { *,*::before,*::after { transition:none!important; animation:none!important; } }
