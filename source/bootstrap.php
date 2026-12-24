@@ -1,12 +1,9 @@
-
 <?php
 
 
 /**
  * Formação PHP | Bootstrap da aplicação.
- *
  * Infraestrutura desenvolvida com auxílio de IA.
- *
  * @package FormacaoPHP
  */
 
@@ -23,7 +20,6 @@ set_error_handler('errorHandler');
 
 /**
  * [ Application Paths ]
- *
  * Define o diretório raiz da Formação PHP.
  */
 define('ROOT_PATH', dirname(__DIR__));
@@ -31,9 +27,7 @@ define('ROOT_PATH', dirname(__DIR__));
 
 /**
  * Formata os nomes dos diretórios dos módulos e aulas.
- *
  * @param string $name Nome original do diretório.
- *
  * @return string Nome formatado para exibição.
  */
 function formatTitle(string $name): string
@@ -47,9 +41,7 @@ function formatTitle(string $name): string
 
 /**
  * Escapa caracteres especiais para uma saída HTML segura.
- *
  * @param string $value Conteúdo original.
- *
  * @return string Conteúdo escapado.
  */
 function escape(string $value): string
@@ -64,12 +56,9 @@ function escape(string $value): string
 
 /**
  * Localiza automaticamente os módulos e suas respectivas aulas.
- *
  * Percorre recursivamente os diretórios numerados,
  * identificando os arquivos index.php disponíveis.
- *
  * Ignora diretórios de dependências e infraestrutura.
- *
  * @return array<string, array<int, array{title: string, url: string}>>
  */
 function getModules(): array
@@ -96,10 +85,7 @@ function getModules(): array
 
         $iterator = new RecursiveIteratorIterator(
             new RecursiveCallbackFilterIterator(
-                new RecursiveDirectoryIterator(
-                    $directory,
-                    FilesystemIterator::SKIP_DOTS
-                ),
+                new RecursiveDirectoryIterator($directory,FilesystemIterator::SKIP_DOTS),
                 static fn ($file) =>
                     !$file->isDir() ||
                     !in_array($file->getFilename(), $excluded, true)
@@ -121,20 +107,12 @@ function getModules(): array
             );
 
             $lessons[] = [
-                'title' => formatTitle(
-                    basename(dirname($path))
-                ),
-                'url' => '/' . implode(
-                    '/',
-                    array_map('rawurlencode', explode('/', $path))
-                )
+                'title' => formatTitle(basename(dirname($path))),
+                'url' => '/' . implode('/',array_map('rawurlencode', explode('/', $path)))
             ];
         }
 
-        usort(
-            $lessons,
-            fn ($a, $b) => strnatcasecmp($a['url'], $b['url'])
-        );
+        usort($lessons,fn ($a, $b) => strnatcasecmp($a['url'], $b['url']));
 
         $modules[$name] = $lessons;
     }
@@ -147,10 +125,8 @@ function getModules(): array
 
 /**
  * Renderiza os recursos visuais compartilhados pelas aulas.
- *
  * Inclui a folha de estilos, favicon, botão de retorno
  * e banner institucional da Formação PHP.
- *
  * @return void
  */
 function renderLessonHeader(): void
@@ -181,11 +157,7 @@ function renderLessonHeader(): void
         </a>
     </nav>
 
-    <img
-        class="logo"
-        src="/source/banner.svg"
-        alt="Formação PHP: dos fundamentos ao avançado"
-    >
+    <img class="logo" src="/source/banner.svg" alt="Formação PHP: dos fundamentos ao avançado" />
 
     HTML;
 }
@@ -193,9 +165,7 @@ function renderLessonHeader(): void
 
 /**
  * Define o título da página de uma aula.
- *
  * @param string $className Nome da aula.
- *
  * @return void
  */
 function pageTitle($className)
@@ -208,11 +178,9 @@ function pageTitle($className)
 
 /**
  * Renderiza um separador visual para os exercícios.
- *
  * @param string      $session Nome da seção.
  * @param int         $line    Número da linha.
  * @param string|null $color   Cor opcional do separador.
- *
  * @return void
  */
 function section($session, $line, $color = null)
@@ -241,12 +209,10 @@ function section($session, $line, $color = null)
 
 /**
  * Manipula os erros encaminhados pelo PHP.
- *
  * @param int    $error   Nível do erro.
  * @param string $message Mensagem do erro.
  * @param string $file    Arquivo de origem.
  * @param int    $line    Número da linha.
- *
  * @return bool Indica se o erro foi tratado.
  */
 function errorHandler($error, $message, $file, $line)
@@ -284,10 +250,8 @@ function errorHandler($error, $message, $file, $line)
 
 /**
  * [ Automatic Lesson Initialization ]
- *
  * Renderiza automaticamente o cabeçalho das aulas,
  * preservando a compatibilidade com os módulos existentes.
- *
  * O dashboard principal não recebe esse cabeçalho.
  */
 if (
