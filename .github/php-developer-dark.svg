@@ -1,18 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="320" viewBox="0 0 1920 320" role="img" aria-label="PHP Developer — Dos primeiros comandos em PHP à criação de um site com MVC">
 <title>PHP Developer — Dos primeiros comandos em PHP à criação de um site com MVC</title>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .letter { animation: wave 6s ease-in-out var(--delay) infinite; }
+  @keyframes wave {
+    0%, 18%, 100% { transform: translateY(0); }
+    9% { transform: translateY(-14px); }
+  }
+}
+</style>
 <g transform="translate(53 40) skewX(-9)" fill-rule="evenodd" stroke-width="2" stroke-linejoin="round">
-<path transform="translate(0 0)" fill="#A6A5FF" stroke="#A6A5FF" d="M0 152V14Q0 0 14 0H73C117 0 139 20 139 57C139 95 115 116 73 116H46V146Q46 160 32 160H8Q0 160 0 152ZM46 79H69C85 79 93 72 93 58C93 44 85 37 69 37H51Q46 37 46 42Z"/>
-<path transform="translate(149 0)" fill="#A6A5FF" stroke="#A6A5FF" d="M0 152V14Q0 0 14 0H38Q46 0 46 8V59H98V14Q98 0 112 0H136Q144 0 144 8V146Q144 160 130 160H106Q98 160 98 152V100H46V146Q46 160 32 160H8Q0 160 0 152Z"/>
-<path transform="translate(308 0)" fill="#A6A5FF" stroke="#A6A5FF" d="M0 152V14Q0 0 14 0H73C117 0 139 20 139 57C139 95 115 116 73 116H46V146Q46 160 32 160H8Q0 160 0 152ZM46 79H69C85 79 93 72 93 58C93 44 85 37 69 37H51Q46 37 46 42Z"/>
-<path transform="translate(510 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M0 152V14Q0 0 14 0H67C119 0 149 26 149 79S120 160 67 160H8Q0 160 0 152ZM46 122H65C89 122 101 109 101 80S89 38 65 38H46Z"/>
-<path transform="translate(671 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M0 152V14Q0 0 14 0H115Q123 0 123 8V24Q123 37 110 37H46V62H103Q111 62 111 70V85Q111 97 99 97H46V123H115Q123 123 123 131V146Q123 160 109 160H8Q0 160 0 152Z"/>
-<path transform="translate(808 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M1 14Q-3 0 11 0H39Q48 0 50 10L78 115L106 11Q109 0 120 0H147Q159 0 155 13L110 149Q107 160 94 160H60Q49 160 46 149Z"/>
-<path transform="translate(981 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M0 152V14Q0 0 14 0H115Q123 0 123 8V24Q123 37 110 37H46V62H103Q111 62 111 70V85Q111 97 99 97H46V123H115Q123 123 123 131V146Q123 160 109 160H8Q0 160 0 152Z"/>
-<path transform="translate(1117 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M0 152V14Q0 0 14 0H38Q46 0 46 8V120H108Q116 120 116 128V146Q116 160 102 160H8Q0 160 0 152Z"/>
-<path transform="translate(1232 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M0 80C0 27 30 -3 79 -3S158 27 158 80S128 163 79 163S0 133 0 80ZM48 80C48 110 58 124 79 124S110 110 110 80S100 36 79 36S48 50 48 80Z"/>
-<path transform="translate(1403 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M0 152V14Q0 0 14 0H73C117 0 139 20 139 57C139 95 115 116 73 116H46V146Q46 160 32 160H8Q0 160 0 152ZM46 79H69C85 79 93 72 93 58C93 44 85 37 69 37H51Q46 37 46 42Z"/>
-<path transform="translate(1552 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M0 152V14Q0 0 14 0H115Q123 0 123 8V24Q123 37 110 37H46V62H103Q111 62 111 70V85Q111 97 99 97H46V123H115Q123 123 123 131V146Q123 160 109 160H8Q0 160 0 152Z"/>
-<path transform="translate(1688 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M0 152V14Q0 0 14 0H76C120 0 141 20 141 54Q141 89 111 102L145 147Q154 160 139 160H105Q96 160 91 152L63 111H46V146Q46 160 32 160H8Q0 160 0 152ZM46 75H71Q94 75 94 56Q94 37 71 37H46Z"/>
+<g class="letter" style="--delay:0ms"><path transform="translate(0 0)" fill="#A6A5FF" stroke="#A6A5FF" d="M0 152V14Q0 0 14 0H73C117 0 139 20 139 57C139 95 115 116 73 116H46V146Q46 160 32 160H8Q0 160 0 152ZM46 79H69C85 79 93 72 93 58C93 44 85 37 69 37H51Q46 37 46 42Z"/></g>
+<g class="letter" style="--delay:90ms"><path transform="translate(149 0)" fill="#A6A5FF" stroke="#A6A5FF" d="M0 152V14Q0 0 14 0H38Q46 0 46 8V59H98V14Q98 0 112 0H136Q144 0 144 8V146Q144 160 130 160H106Q98 160 98 152V100H46V146Q46 160 32 160H8Q0 160 0 152Z"/></g>
+<g class="letter" style="--delay:180ms"><path transform="translate(308 0)" fill="#A6A5FF" stroke="#A6A5FF" d="M0 152V14Q0 0 14 0H73C117 0 139 20 139 57C139 95 115 116 73 116H46V146Q46 160 32 160H8Q0 160 0 152ZM46 79H69C85 79 93 72 93 58C93 44 85 37 69 37H51Q46 37 46 42Z"/></g>
+<g class="letter" style="--delay:270ms"><path transform="translate(510 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M0 152V14Q0 0 14 0H67C119 0 149 26 149 79S120 160 67 160H8Q0 160 0 152ZM46 122H65C89 122 101 109 101 80S89 38 65 38H46Z"/></g>
+<g class="letter" style="--delay:360ms"><path transform="translate(671 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M0 152V14Q0 0 14 0H115Q123 0 123 8V24Q123 37 110 37H46V62H103Q111 62 111 70V85Q111 97 99 97H46V123H115Q123 123 123 131V146Q123 160 109 160H8Q0 160 0 152Z"/></g>
+<g class="letter" style="--delay:450ms"><path transform="translate(808 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M1 14Q-3 0 11 0H39Q48 0 50 10L78 115L106 11Q109 0 120 0H147Q159 0 155 13L110 149Q107 160 94 160H60Q49 160 46 149Z"/></g>
+<g class="letter" style="--delay:540ms"><path transform="translate(981 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M0 152V14Q0 0 14 0H115Q123 0 123 8V24Q123 37 110 37H46V62H103Q111 62 111 70V85Q111 97 99 97H46V123H115Q123 123 123 131V146Q123 160 109 160H8Q0 160 0 152Z"/></g>
+<g class="letter" style="--delay:630ms"><path transform="translate(1117 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M0 152V14Q0 0 14 0H38Q46 0 46 8V120H108Q116 120 116 128V146Q116 160 102 160H8Q0 160 0 152Z"/></g>
+<g class="letter" style="--delay:720ms"><path transform="translate(1232 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M0 80C0 27 30 -3 79 -3S158 27 158 80S128 163 79 163S0 133 0 80ZM48 80C48 110 58 124 79 124S110 110 110 80S100 36 79 36S48 50 48 80Z"/></g>
+<g class="letter" style="--delay:810ms"><path transform="translate(1403 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M0 152V14Q0 0 14 0H73C117 0 139 20 139 57C139 95 115 116 73 116H46V146Q46 160 32 160H8Q0 160 0 152ZM46 79H69C85 79 93 72 93 58C93 44 85 37 69 37H51Q46 37 46 42Z"/></g>
+<g class="letter" style="--delay:900ms"><path transform="translate(1552 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M0 152V14Q0 0 14 0H115Q123 0 123 8V24Q123 37 110 37H46V62H103Q111 62 111 70V85Q111 97 99 97H46V123H115Q123 123 123 131V146Q123 160 109 160H8Q0 160 0 152Z"/></g>
+<g class="letter" style="--delay:990ms"><path transform="translate(1688 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M0 152V14Q0 0 14 0H76C120 0 141 20 141 54Q141 89 111 102L145 147Q154 160 139 160H105Q96 160 91 152L63 111H46V146Q46 160 32 160H8Q0 160 0 152ZM46 75H71Q94 75 94 56Q94 37 71 37H46Z"/></g>
 </g>
 <text x="960" y="284" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="55" fill="#F1F3FF">Dos primeiros comandos em PHP à criação de um site com MVC</text>
 </svg>

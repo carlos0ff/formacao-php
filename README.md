@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./.github/php-developer-dark.svg?v=d99cc5a8a0">
-    <img src="./.github/php-developer-light.svg?v=d99cc5a8a0" width="640" alt="PHP Developer — Dos primeiros comandos em PHP à criação de um site com MVC">
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/php-developer-dark.svg?v=wave1">
+    <img src="./.github/php-developer-light.svg?v=wave1" width="640" alt="PHP Developer — Dos primeiros comandos em PHP à criação de um site com MVC">
   </picture>
 </p>
 
