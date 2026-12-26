@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./.github/wordmark-dark.svg">
-    <img src="./.github/wordmark.svg" width="640" alt="Formação PHP — Fundamentos de PHP e arquitetura MVC">
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/php-developer-dark.svg">
+    <img src="./.github/php-developer-light.svg" width="640" alt="PHP Developer">
   </picture>
 </p>
 
