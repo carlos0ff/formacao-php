@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="240" viewBox="0 0 1920 240" role="img" aria-label="PHP Developer">
-<title>PHP Developer</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="320" viewBox="0 0 1920 320" role="img" aria-label="PHP Developer — Dos primeiros comandos em PHP à criação de um site com MVC">
+<title>PHP Developer — Dos primeiros comandos em PHP à criação de um site com MVC</title>
 <g transform="translate(53 40) skewX(-9)" fill-rule="evenodd" stroke-width="2" stroke-linejoin="round">
 <path transform="translate(0 0)" fill="#A6A5FF" stroke="#A6A5FF" d="M0 152V14Q0 0 14 0H73C117 0 139 20 139 57C139 95 115 116 73 116H46V146Q46 160 32 160H8Q0 160 0 152ZM46 79H69C85 79 93 72 93 58C93 44 85 37 69 37H51Q46 37 46 42Z"/>
 <path transform="translate(149 0)" fill="#A6A5FF" stroke="#A6A5FF" d="M0 152V14Q0 0 14 0H38Q46 0 46 8V59H98V14Q98 0 112 0H136Q144 0 144 8V146Q144 160 130 160H106Q98 160 98 152V100H46V146Q46 160 32 160H8Q0 160 0 152Z"/>
@@ -13,4 +13,6 @@
 <path transform="translate(1403 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M0 152V14Q0 0 14 0H73C117 0 139 20 139 57C139 95 115 116 73 116H46V146Q46 160 32 160H8Q0 160 0 152ZM46 79H69C85 79 93 72 93 58C93 44 85 37 69 37H51Q46 37 46 42Z"/>
 <path transform="translate(1552 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M0 152V14Q0 0 14 0H115Q123 0 123 8V24Q123 37 110 37H46V62H103Q111 62 111 70V85Q111 97 99 97H46V123H115Q123 123 123 131V146Q123 160 109 160H8Q0 160 0 152Z"/>
 <path transform="translate(1688 0)" fill="#F1F3FF" stroke="#F1F3FF" d="M0 152V14Q0 0 14 0H76C120 0 141 20 141 54Q141 89 111 102L145 147Q154 160 139 160H105Q96 160 91 152L63 111H46V146Q46 160 32 160H8Q0 160 0 152ZM46 75H71Q94 75 94 56Q94 37 71 37H46Z"/>
-</g></svg>
+</g>
+<text x="960" y="284" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="55" fill="#F1F3FF">Dos primeiros comandos em PHP à criação de um site com MVC</text>
+</svg>
