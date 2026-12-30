@@ -74,7 +74,9 @@ $array = [
 // print $array;
 
 // print_r exibe a estrutura do array de forma legível (chaves e valores)
+echo '<pre>';
 print_r($array);
+echo '</pre>';
 
 var_dump($array);
 
@@ -130,4 +132,7 @@ var_dump(
     $retorno
 );
 
-var_dump($_SERVER);
+// Mostra apenas os dados da requisição usados no exemplo, sem cookies.
+var_dump(array_intersect_key($_SERVER, array_flip([
+    'REQUEST_METHOD', 'SCRIPT_NAME', 'SERVER_PROTOCOL', 'SERVER_PORT'
+])));
