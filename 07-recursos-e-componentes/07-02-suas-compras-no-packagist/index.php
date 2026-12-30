@@ -1,5 +1,5 @@
 <?php
-require __DIR__ . '/../../suporte/bootstrap.php';
+require __DIR__ . '/../../source/bootstrap.php';
 pageTitle("07.02 - Suas compras no packagist");
 
 require __DIR__ . "/../source/autoload.php";

@@ -1,5 +1,5 @@
 <?php
-require __DIR__ . '/../../suporte/bootstrap.php';
+require __DIR__ . '/../../source/bootstrap.php';
 pageTitle("07.11 - Uma camada de controle");
 
 require __DIR__ . "/../vendor/autoload.php";

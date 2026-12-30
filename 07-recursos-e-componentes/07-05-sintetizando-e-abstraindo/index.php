@@ -1,5 +1,5 @@
 <?php
-require __DIR__ . '/../../suporte/bootstrap.php';
+require __DIR__ . '/../../source/bootstrap.php';
 pageTitle("07.05 - Sintetizando e abstraindo");
 
 require __DIR__ . "/../vendor/autoload.php";

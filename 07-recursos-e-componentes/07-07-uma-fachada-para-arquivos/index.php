@@ -1,5 +1,5 @@
 <?php
-require __DIR__ . '/../../suporte/bootstrap.php';
+require __DIR__ . '/../../source/bootstrap.php';
 pageTitle("07.07 - Uma fachada para arquivos");
 
 require __DIR__ . "/../vendor/autoload.php";
