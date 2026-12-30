@@ -1,5 +1,5 @@
 <?php
-require __DIR__ . '/../../suporte/bootstrap.php';
+require __DIR__ . '/../../source/bootstrap.php';
 pageTitle("06.09 - Segurança e gestão de senhas");
 
 require __DIR__ . "/../source/autoload.php";

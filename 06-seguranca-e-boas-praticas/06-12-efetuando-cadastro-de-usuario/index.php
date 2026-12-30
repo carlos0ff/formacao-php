@@ -1,5 +1,5 @@
 <?php
-require __DIR__ . '/../../suporte/bootstrap.php';
+require __DIR__ . '/../../source/bootstrap.php';
 pageTitle("06.12 - Efetuando cadastro de usuário");
 
 require __DIR__ . "/../source/autoload.php";

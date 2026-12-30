@@ -1,5 +1,5 @@
 <?php
-require __DIR__ . '/../../suporte/bootstrap.php';
+require __DIR__ . '/../../source/bootstrap.php';
 pageTitle("06.05 - Uma única interface de erros");
 
 require __DIR__ . "/../source/autoload.php";
