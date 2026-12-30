@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 258 60" role="img" aria-label="PHP Developer">
+<g stroke="#fff" stroke-width="2" stroke-linejoin="round" fill="#8993be">
+<path d="M5 39V23C5 9 21 8 37 10L54 12Q67 0 78 14Q87 19 86 34V40Q86 49 92 40L97 43Q93 60 82 54Q76 51 76 41L68 40V53H55L53 43H24L20 53H7Z"/>
+<path d="M62 14Q43 3 46 22Q48 40 63 36Q69 34 68 25" fill="#6977ad"/>
+</g>
+<path d="M81 34Q78 43 67 40L74 33Z" fill="white"/>
+<circle cx="77" cy="22" r="3" fill="#111d49"/><circle cx="78" cy="21" r="1" fill="white"/>
+<text x="9" y="33" font-family="Arial,sans-serif" font-size="19" font-style="italic" font-weight="bold" fill="#10193d">php</text>
+<text x="105" y="40" font-family="Arial,sans-serif" font-weight="bold" font-size="30" fill="white" stroke="#122879" stroke-width="3" paint-order="stroke">Developer</text>
+</svg>

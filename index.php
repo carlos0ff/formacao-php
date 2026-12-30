@@ -29,6 +29,7 @@ $modules = getModules();
 <body class="dashboard">
 
     <main>
+        <img class="logo" src="/source/php-full-stack-developer.png" width="1024" height="391" alt="PHP Full Stack Developer">
 
         <?php foreach ($modules as $name => $lessons): ?>
 

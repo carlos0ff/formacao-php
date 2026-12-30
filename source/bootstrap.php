@@ -157,7 +157,7 @@ function renderLessonHeader(): void
         </a>
     </nav>
 
-    <img class="logo" src="/source/banner.svg" alt="Formação PHP: dos fundamentos ao avançado" />
+    <img class="logo" src="/source/php-full-stack-developer.png" width="1024" height="391" alt="PHP Full Stack Developer">
 
     HTML;
 }
