@@ -32,14 +32,14 @@ Para experimentar a aula de [comandos de saída](./02-iniciando-do-zero-com-php/
 git clone https://github.com/carlos0ff/formacao-php.git
 cd formacao-php
 php --version
-php -S 127.0.0.1:8080 -t .
+./iniciar.sh
 ```
 
 Abra [a aula 02.03 no navegador](http://127.0.0.1:8080/02-iniciando-do-zero-com-php/02-03-comandos-de-saida/). Localize o primeiro `echo` no arquivo `index.php`, altere o texto e recarregue a página para conferir o resultado.
 
 ### Usar o Xdebug
 
-Se tiver a extensão instalada, encerre o servidor com `Ctrl+C` e use o comando abaixo para visualizar a saída formatada de `var_dump()`.
+O script `./iniciar.sh` ativa o modo `develop` do Xdebug apenas neste servidor. Com a extensão instalada, o navegador exibe `var_dump()` com tipos, cores e recuos em todas as aulas. Para iniciar manualmente, use o comando abaixo.
 
 ```bash
 php -d xdebug.mode=develop -S 127.0.0.1:8080 -t .
